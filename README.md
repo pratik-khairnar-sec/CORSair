@@ -18,7 +18,7 @@
 [![Zero Dependencies](https://img.shields.io/badge/Zero_Install-Single_HTML-brightgreen.svg?style=for-the-badge&logo=html5&logoColor=white)](#-zero-install-quick-start)
 [![Telegram Integration](https://img.shields.io/badge/Telegram_Bot-Instant_Delivery-29b6f6.svg?style=for-the-badge&logo=telegram&logoColor=white)](#-instant-telegram-exfiltration)
 [![Designed For](https://img.shields.io/badge/Audience-Bug_Bounty_%26_Pentesting-red.svg?style=for-the-badge&logo=target)](https://github.com/pratik-khairnar-sec)
-[![Medium Article](https://img.shields.io/badge/Medium-Deep_Dive_Writeup-black.svg?style=for-the-badge&logo=medium)](https://pratik-khairnar-sec.medium.com/)
+[![Medium Article](https://img.shields.io/badge/Medium-Deep_Dive_Writeup-black.svg?style=for-the-badge&logo=medium)](https://pratikkhairnarsec.medium.com/)
 [![X Thread](https://img.shields.io/badge/X-Official_Thread-000000.svg?style=for-the-badge&logo=x)](https://x.com/PratikSec/status/2108584870293451190)
 [![Portfolio Sandbox](https://img.shields.io/badge/Live_Sandbox-Portfolio_Demo-38bdf8.svg?style=for-the-badge&logo=shield)](https://pratikkhairnarsec.web.app/)
 [![Discord](https://img.shields.io/badge/Discord-pratik.khairnar.sec-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1531910259080167494)
